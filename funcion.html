@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <title>Painel Principal | Farmácia Alegria</title>
+    <link rel="stylesheet" href="css/funcio.css">
+</head>
+<body>
+
+<div class="container">
+    <div class="card">
+        <h1>Farmácia Alegria</h1>
+        <p class="subtitle">Sistema de Gestão de Medicamentos</p>
+
+        <div class="buttons-grid">
+
+
+            <button class="action-btn">
+                <span>🗑️</span>
+                <a href="Vendas.html">Registrar Vendas de produtos</a>
+            </button>
+
+            <button class="action-btn">
+                <span>🔍</span>
+                <a href="consultarFuncionario.html">Consultar Estoque</a>
+            </button>
+
+        </div>
+
+        <div class="info-box">
+            <h3>📊 Lembrete</h3>
+            <ul>
+                <li>Trabalhe com Propósito</li>
+                <li>Seje eficiente</li>
+                <li>Respeite os clientes</li>
+            </ul>
+        </div>
+
+        <p class="footer-text">
+            Sistema de Gestão de Estoque • Farmácia Alegria <br>
+            <a href="#" onclick="logout()">Terminar sessão</a>
+        </p>
+    </div>
+</div>
+    <script >
+        function logout() {
+        localStorage.clear();
+        window.location.href = "login.html";
+        }
+    </script>
+    <script src="js/protecao.js"></script>
+</body>
+</html>

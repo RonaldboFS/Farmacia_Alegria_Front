@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Realizar Venda | Farmácia Alegria</title>
+    <link rel="stylesheet" href="css/nn.css">
+</head>
+<body>
+
+<header>Realizar Venda</header>
+
+<div class="container">
+
+    <form id="formVenda">
+        <label>Medicamento</label>
+        <select id="medicamento" required>
+            <option value="">Selecione o medicamento</option>
+        </select>
+
+        <label>Quantidade Disponível</label>
+        <input type="number" id="quantidadeDisponivel" disabled>
+
+        <label>Preço Unitário (Kz)</label>
+        <input type="number" id="preco" disabled>
+
+        <label>Quantidade a Vender</label>
+        <input type="number" id="quantidadeVenda" min="1" required>
+
+        <h3>Total a Pagar: <span id="total">0</span> Kz</h3>
+
+        <button type="submit" class="add-btn">💰 Confirmar Venda</button>
+        <button type="button" class="add-btn"><a href="funcion.html">⬅ Voltar</a></button>
+    </form>
+
+</div>
+
+<script src="js/vendas.js"></script>
+<script src="js/protecao.js"></script>
+</body>
+</html>

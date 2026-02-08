@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bem-vindo | Farmácia Alegria</title>
+
+    <style>
+        /* ===============================
+           Variáveis de cores
+        ================================ */
+        :root {
+            --primary-green: #1b8f3a;
+            --secondary-green: #4caf50;
+            --glass-bg: rgba(27, 143, 58, 0.9);
+            --text-green: #1b5e20;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Arial', sans-serif;
+        }
+
+        body {
+            height: 100vh;
+            background: #ffffff; /* fundo branco */
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-start;
+            align-items: center;
+            color: var(--text-green);
+        }
+
+        /* ===============================
+           NAVBAR
+        ================================ */
+        nav {
+            width: 100%;
+            padding: 20px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: var(--primary-green); /* header verde */
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .logo {
+            font-size: 22px;
+            font-weight: bold;
+            color: #ffffff; /* logo branca */
+            text-decoration: none;
+        }
+
+        .nav-buttons a {
+            text-decoration: none;
+            padding: 12px 24px;
+            margin-left: 15px;
+            background: var(--secondary-green);
+            color: white;
+            font-weight: 600;
+            border-radius: 10px;
+            transition: background 0.3s, transform 0.2s;
+        }
+
+        .nav-buttons a:hover {
+            background: #1b8f3a;
+            transform: translateY(-2px);
+        }
+
+        /* ===============================
+           INFORMAÇÕES CENTRAIS
+        ================================ */
+        .content {
+            flex: 1;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 40px;
+        }
+
+        .content h1 {
+            font-size: 36px;
+            margin-bottom: 20px;
+        }
+
+        .content p {
+            font-size: 18px;
+            line-height: 1.6;
+        }
+
+        /* ===============================
+           FOOTER
+        ================================ */
+        footer {
+            width: 100%;
+            text-align: center;
+            padding: 20px;
+            background: var(--primary-green); /* footer verde */
+            color: #ffffff;
+            font-size: 14px;
+        }
+
+    </style>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav>
+        <a href="#" class="logo">Farmácia Alegria</a>
+        <div class="nav-buttons">
+            <a href="login.html">Iniciar Sessão</a>
+        </div>
+    </nav>
+
+    <!-- Conteúdo central -->
+    <div class="content">
+        <div>
+            <h1>Bem-vindo à Farmácia Alegria</h1>
+            <p>
+                Sistema de Gestão de Medicamentos<br>
+                Controle, organização e confiança ao seu alcance.
+            </p>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        &copy; 2025 Farmácia Alegria • Todos os direitos reservados
+    </footer>
+</body>
+</html>

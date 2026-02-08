@@ -1,0 +1,89 @@
+body {
+            margin: 0;
+            font-family: 'Inter', sans-serif;
+            background: linear-gradient(135deg, #1b8f3a, #4caf50);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .card {
+            background: #ffffff;
+            padding: 40px;
+            border-radius: 14px;
+            width: 100%;
+            max-width: 700px;
+            box-shadow: 0 12px 30px rgba(0,0,0,0.2);
+        }
+
+        h1 {
+            text-align: center;
+            color: #1b8f3a;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: #666;
+            margin-bottom: 30px;
+        }
+
+        /* 🔥 AQUI ESTÁ A MUDANÇA */
+        .buttons-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr); /* 2 em cima, 2 em baixo */
+            gap: 20px;
+        }
+
+        .action-btn {
+            background: linear-gradient(135deg, #1b8f3a, #4caf50);
+            color: white;
+            border: none;
+            border-radius: 12px;
+            padding: 30px 20px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 10px;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .action-btn span {
+            font-size: 32px;
+        }
+
+        .action-btn:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+        }
+
+        @media (max-width: 600px) {
+            .buttons-grid {
+                grid-template-columns: 1fr; /* no telemóvel fica um em baixo do outro */
+            }
+        }
+        .action-btn a{
+            text-decoration: none;
+            color: aliceblue;
+        }
+
+.footer-text {
+    text-align: center;
+    font-size: 13px;
+    color: #777;
+}
+
+/* 📱 no telemóvel continua bonito */
+@media (max-width: 600px) {
+    .dashboard {
+        grid-template-columns: 1fr;
+    }
+
+    .btn {
+        padding: 25px;
+    }
+}

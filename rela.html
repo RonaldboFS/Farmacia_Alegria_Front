@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Relatório do Sistema | Farmácia Alegria</title>
+    <link rel="stylesheet" href="css/nn.css">
+</head>
+<body>
+
+<header>Relatório de Movimentações</header>
+
+<div class="container">
+
+    <form id="formRelatorio">
+        <label for="dataInicio">Data Inicial</label>
+        <input type="date" id="dataInicio" required>
+
+        <label for="dataFim">Data Final</label>
+        <input type="date" id="dataFim" required>
+
+        <button type="submit" class="add-btn">📄 Gerar Relatório em PDF</button>
+        <button type="button" class="add-btn"><a href="Adm.html">⬅ Voltar</a></button>
+    </form>
+
+</div>
+
+<script>
+const API_RELATORIO = 'https://apialegria-production.up.railway.app/api/relatorio';
+
+const form = document.getElementById('formRelatorio');
+const dataInicioInput = document.getElementById('dataInicio');
+const dataFimInput = document.getElementById('dataFim');
+
+form.addEventListener('submit', (e) => {
+    e.preventDefault();
+
+    const dataInicio = dataInicioInput.value;
+    const dataFim = dataFimInput.value;
+
+    if (!dataInicio || !dataFim) {
+        alert('Selecione as duas datas ❌');
+        return;
+    }
+
+    if (dataInicio > dataFim) {
+        alert('A data inicial não pode ser maior que a data final ❌');
+        return;
+    }
+
+    // Abre o PDF (download automático)
+    const url = `${API_RELATORIO}?data_inicio=${dataInicio}&data_fim=${dataFim}`;
+    window.open(url, '_blank');
+});
+
+</script>
+<script src="js/protecao.js"></script>
+</body>
+</html>

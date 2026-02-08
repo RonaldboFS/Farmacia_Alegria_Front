@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerir Funcionários | Farmácia Alegria</title>
+    <link rel="stylesheet" href="css/gfunc.css">
+</head>
+<body>
+
+<header>Gerir Funcionários</header>
+
+<div class="container">
+    <h2>Lista de Funcionários</h2>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Nome</th>
+                <th>Função</th>
+                <th>Email</th>
+                <th>Ações</th>
+            </tr>
+        </thead>
+        <tbody id="funcionarios-tbody">
+            <!-- Funcionários serão inseridos aqui dinamicamente -->
+        </tbody>
+    </table>
+
+    <button class="add-btn"><a href="CadastroFuncionario.html">➕ Cadastrar Novo Funcionário</a></button>
+    <a href="Adm.html" class="back-link">← Voltar ao Painel Principal</a>
+</div>
+<script src="js/protecao.js"></script>
+<script src="js/gfunc.js"></script>
+</body>
+</html>

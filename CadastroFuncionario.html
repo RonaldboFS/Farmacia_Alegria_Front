@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <title>Cadastro de Funcionário | Farmácia Alegria</title>
+    <link rel="stylesheet" href="css/cadastro-funcionario.css">
+</head>
+<body>
+
+    <div class="container">
+        <div class="card">
+            <h1>Farmácia Alegria</h1>
+            <p class="subtitle">Cadastro de Funcionários</p>
+            <form id="formFuncionario">
+                <input type="text" id="nome" placeholder="Nome completo" required>
+
+                <input type="email" id="email" placeholder="E-mail" required>
+
+                <input type="password" id="senha" placeholder="********" required>
+
+                <select id="cargo" required>
+                    <option value="">Selecione o cargo</option>
+                    <option value="funcionario">Atendente</option>
+                </select>
+
+                <button type="submit">Cadastrar Funcionário</button>
+            </form>
+
+            <p class="footer-text">
+                <a href="gfun.html">Voltar</a><br>
+                Sistema de Gestão de Estoque • Farmácia Alegria 
+                
+            </p>
+        </div>
+    </div>
+<script src="js/cadastro-funcionario.js"></script>
+<script src="js/protecao.js"></script>
+</body>
+</html>

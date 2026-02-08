@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Editar Medicamentos | Farmácia Alegria</title>
+    <style>
+        :root {
+            --primary-green: #1b8f3a;
+            --secondary-green: #4caf50;
+            --text-green: #1b5e20;
+            --glass-bg: rgba(255,255,255,0.9);
+        }
+
+        body {
+            background: #ffffff;
+            color: var(--text-green);
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 20px;
+        }
+
+        header {
+            background: var(--primary-green);
+            color: white;
+            padding: 15px 20px;
+            border-radius: 8px;
+            text-align: center;
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        .container {
+            max-width: 500px;
+            margin: 40px auto;
+            background: var(--glass-bg);
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 25px;
+        }
+
+        label {
+            display: block;
+            margin-top: 15px;
+            font-weight: bold;
+        }
+
+        input, select {
+            width: 93%;
+            padding: 14px;
+            border-radius: 8px;
+            margin-bottom: 8px;
+            border: 1px solid #ccc;
+        }
+
+        button {
+            margin-top: 25px;
+            padding: 12px;
+            width: 100%;
+            background: linear-gradient(135deg, var(--primary-green), var(--secondary-green));
+            color: white;
+            border: none;
+            border-radius: 25px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            opacity: 0.9;
+        }
+
+        .back-link {
+            display: inline-block;
+            margin-top: 20px;
+            text-decoration: none;
+            color: var(--text-green);
+            font-weight: bold;
+        }
+
+        .back-link:hover {
+            color: var(--primary-green);
+        }
+    </style>
+</head>
+<body>
+
+<header>Editar Medicamentos</header>
+
+<div class="container">
+    <h2>Selecione o medicamento a editar</h2>
+
+    <form id="formCadastro">
+
+        <input type="text" id="nome" name="nome" placeholder="Novo nome do medicamento">
+
+        <input type="number" id="quantidade" name="quantidade" placeholder="Quantidade disponível">
+
+        <input type="number" id="quantidade_minima" name="quantidade_minima" placeholder="Quantidade mínima">
+
+        <input type="number" id="preco" name="preco" placeholder="Preço do medicamento">
+
+        <button type="submit">Atualizar Medicamento</button>
+    </form>
+
+    <a href="geri.html" class="back-link">← Voltar ao Painel Principal</a>
+</div>
+    <script src="js/editam.js"></script>
+    <script src="js/protecao.js"></script>
+</body>
+</html>

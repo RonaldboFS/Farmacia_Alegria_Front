@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <title>Painel Administrativo | Farmácia Alegria</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/funcio.css">
+    <style>
+        
+    </style>
+</head>
+<body>
+
+<div class="card">
+    <h1>Farmácia Alegria</h1>
+    <p class="subtitle">Painel Administrativo</p>
+
+    <div class="buttons-grid">
+        <button class="action-btn">
+            <span>👤</span>
+           <a href="gfun.html">Gerir Usuários</a> 
+        </button>
+
+        <button class="action-btn">
+            <span>🔍</span>
+            <a href="Consulta.html">Consultar estoque</a>
+        </button>
+
+        <button class="action-btn">
+            <span>📊</span>
+            <a href="rela.html">Gerar Relatório</a>
+        </button>
+
+        <button class="action-btn">
+            <span>🗑️</span>
+            <a href="geri.html">Gerir Produtos</a>
+        </button>
+
+        
+    </div>
+    <p class="footer-text" >
+            <br><br>Sistema de Gestão de Estoque • Farmácia Alegria <br>
+            <a href="#" onclick="logout()">Terminar sessão</a>
+        </p>
+</div>
+<script src="js/auth-admin.js"></script>
+<script >
+    function logout() {
+    localStorage.clear();
+    window.location.href = "login.html";
+}
+</script>
+
+</body>
+</html>
